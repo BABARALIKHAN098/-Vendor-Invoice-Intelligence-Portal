@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.pkl
+# Ignore database
+*.db
+
+# Ignore system bug file
+nul
